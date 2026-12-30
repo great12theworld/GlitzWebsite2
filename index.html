@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>JohnWebsite</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Inter:wght@700&family=JetBrains+Mono:wght@700&family=Outfit:wght@700&family=Plus+Jakarta+Sans:wght@700&family=Space+Grotesk:wght@700&family=Urbanist:wght@700&display=swap" rel="stylesheet">
+    </head>
+
+    <body class="text-center bg-purple-300">
+        <h1 class="text-purple-700 text-4xl">This is <span id="changing-word">GLITZ</span></h1>
+        <p> This will be a website where I can show off projects I guess</p>
+
+
+
+
+
+
+        <script>
+            const fonts=[
+                "'Inter', sans-serif",
+                "'Outfit', sans-serif",
+                "'Space Grotesk', sans-serif",
+                "'DM Sans', sans-serif",
+                "'Plus Jakarta Sans', sans-serif",
+                "'Urbanist', sans-serif",
+                "'JetBrains Mono', monospace"
+            ];
+            const target = document.getElementById("changing-word");
+            let index = 0;
+            setInterval(() => {
+                target.style.fontFamily = fonts[index];
+                index = (index + 1) % fonts.length;
+            }, 250);
+        </script>
+    </body>
+
+</html>
